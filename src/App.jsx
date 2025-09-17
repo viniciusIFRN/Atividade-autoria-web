@@ -11,6 +11,7 @@ import Redes from './HiperTextosMenu/redes';
 import Manutencao from './HiperTextosMenu/manutencao';
 import Banco from './HiperTextosMenu/bd';
 import Autoria_web from './HiperTextosMenu/autoria_web';
+import Login from './login e cadastro/login';
 
 function App() {
   return (
